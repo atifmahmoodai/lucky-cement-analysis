@@ -1,0 +1,4 @@
+.venv/
+data/*.pdf
+reports/page_*.png
+data/*.pkl
